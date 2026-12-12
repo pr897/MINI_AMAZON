@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEasy - Mini E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            ShopEasy
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+                onkeyup="searchProducts()"
+            >
+        </div>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Cart
+            <span id="cartCount">0</span>
+        </a>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div>
+            <h1>Welcome to ShopEasy</h1>
+
+            <p>
+                Discover amazing products at great prices.
+            </p>
+
+            <button onclick="scrollToProducts()">
+                Shop Now
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <main class="container" id="productsSection">
+
+        <h2>Featured Products</h2>
+
+        <div id="productGrid" class="product-grid">
+            <!-- Products will be added using JavaScript -->
+        </div>
+
+    </main>
+
+
+    <!-- Product Details Popup -->
+    <div id="productModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeModal()">
+                &times;
+            </span>
+
+            <img id="modalImage" src="" alt="Product">
+
+            <div class="modal-info">
+
+                <h2 id="modalTitle"></h2>
+
+                <p id="modalDescription"></p>
+
+                <h3 id="modalPrice"></h3>
+
+                <button id="modalCartButton">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 ShopEasy | Mini E-Commerce Website
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
